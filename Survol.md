@@ -1,1 +1,1 @@
-Welcome to the Gladiatron wiki!
+# Mécaniques de jeu
